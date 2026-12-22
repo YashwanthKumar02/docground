@@ -1,0 +1,100 @@
+{"id": "a01", "kind": "answerable", "group": "public", "question": "Are Kubernetes Secrets encrypted by default?", "docs": ["concepts/configuration/secret", "concepts/security/secrets-good-practices"]}
+{"id": "a02", "kind": "answerable", "group": "public", "question": "What is the difference between a ConfigMap and a Secret?", "docs": ["concepts/configuration/configmap", "concepts/configuration/secret"]}
+{"id": "a03", "kind": "answerable", "group": "public", "question": "What happens when a container exceeds its memory limit?", "docs": ["concepts/configuration/manage-resources-containers", "concepts/workloads/pods/pod-qos"]}
+{"id": "a04", "kind": "answerable", "group": "public", "question": "What are the three Pod QoS classes?", "docs": ["concepts/workloads/pods/pod-qos"]}
+{"id": "a05", "kind": "answerable", "group": "public", "question": "What is the difference between a liveness probe and a readiness probe?", "docs": ["concepts/workloads/pods/probes"]}
+{"id": "a06", "kind": "answerable", "group": "public", "question": "What phases can a Pod be in during its lifecycle?", "docs": ["concepts/workloads/pods/pod-lifecycle"]}
+{"id": "a07", "kind": "answerable", "group": "public", "question": "How long is the default grace period when a Pod is terminated?", "docs": ["concepts/workloads/pods/pod-termination", "concepts/workloads/pods/pod-lifecycle"]}
+{"id": "a08", "kind": "answerable", "group": "public", "question": "What are init containers used for?", "docs": ["concepts/workloads/pods/init-containers"]}
+{"id": "a09", "kind": "answerable", "group": "public", "question": "How are sidecar containers different from init containers?", "docs": ["concepts/workloads/pods/sidecar-containers"]}
+{"id": "a10", "kind": "answerable", "group": "public", "question": "When should I use a StatefulSet instead of a Deployment?", "docs": ["concepts/workloads/controllers/statefulset"]}
+{"id": "a11", "kind": "answerable", "group": "public", "question": "How does a Deployment perform a rolling update?", "docs": ["concepts/workloads/controllers/deployment"]}
+{"id": "a12", "kind": "answerable", "group": "public", "question": "How do I roll back a Deployment to a previous revision?", "docs": ["concepts/workloads/controllers/deployment"]}
+{"id": "a13", "kind": "answerable", "group": "public", "question": "What does a DaemonSet do?", "docs": ["concepts/workloads/controllers/daemonset"]}
+{"id": "a14", "kind": "answerable", "group": "ops", "question": "How do I schedule a Job to run every night with cron syntax?", "docs": ["concepts/workloads/controllers/cron-jobs", "tasks/job/automated-tasks-with-cron-jobs"]}
+{"id": "a15", "kind": "answerable", "group": "public", "question": "What does backoffLimit control in a Job?", "docs": ["concepts/workloads/controllers/job"]}
+{"id": "a16", "kind": "answerable", "group": "public", "question": "How can finished Jobs be cleaned up automatically?", "docs": ["concepts/workloads/controllers/ttlafterfinished", "concepts/workloads/controllers/job"]}
+{"id": "a17", "kind": "answerable", "group": "public", "question": "What is the difference between ClusterIP, NodePort and LoadBalancer Services?", "docs": ["concepts/services-networking/service"]}
+{"id": "a18", "kind": "answerable", "group": "public", "question": "What is a headless Service?", "docs": ["concepts/services-networking/service", "concepts/services-networking/dns-pod-service"]}
+{"id": "a19", "kind": "answerable", "group": "public", "question": "What DNS name does a Service get inside the cluster?", "docs": ["concepts/services-networking/dns-pod-service"]}
+{"id": "a20", "kind": "answerable", "group": "public", "question": "What is the difference between Ingress and the Gateway API?", "docs": ["concepts/services-networking/gateway", "concepts/services-networking/ingress"]}
+{"id": "a21", "kind": "answerable", "group": "public", "question": "Do I need an ingress controller for Ingress resources to work?", "docs": ["concepts/services-networking/ingress", "concepts/services-networking/ingress-controllers"]}
+{"id": "a22", "kind": "answerable", "group": "public", "question": "How do network policies isolate pods?", "docs": ["concepts/services-networking/network-policies"]}
+{"id": "a23", "kind": "answerable", "group": "public", "question": "What are EndpointSlices?", "docs": ["concepts/services-networking/endpoint-slices"]}
+{"id": "a24", "kind": "answerable", "group": "public", "question": "What is the difference between a PersistentVolume and a PersistentVolumeClaim?", "docs": ["concepts/storage/persistent-volumes"]}
+{"id": "a25", "kind": "answerable", "group": "public", "question": "What access modes can a PersistentVolume have?", "docs": ["concepts/storage/persistent-volumes"]}
+{"id": "a26", "kind": "answerable", "group": "public", "question": "What is a StorageClass used for?", "docs": ["concepts/storage/storage-classes", "concepts/storage/dynamic-provisioning"]}
+{"id": "a27", "kind": "answerable", "group": "public", "question": "What is an emptyDir volume and when is it deleted?", "docs": ["concepts/storage/volumes", "concepts/storage/ephemeral-volumes"]}
+{"id": "a28", "kind": "answerable", "group": "public", "question": "How do volume snapshots work?", "docs": ["concepts/storage/volume-snapshots"]}
+{"id": "a29", "kind": "answerable", "group": "public", "question": "How do taints and tolerations work?", "docs": ["concepts/scheduling-eviction/taint-and-toleration"]}
+{"id": "a30", "kind": "answerable", "group": "public", "question": "What is node affinity?", "docs": ["concepts/scheduling-eviction/assign-pod-node"]}
+{"id": "a31", "kind": "answerable", "group": "public", "question": "How do I spread pods evenly across zones?", "docs": ["concepts/scheduling-eviction/topology-spread-constraints"]}
+{"id": "a32", "kind": "answerable", "group": "public", "question": "What is pod priority and preemption?", "docs": ["concepts/scheduling-eviction/pod-priority-preemption"]}
+{"id": "a33", "kind": "answerable", "group": "public", "question": "What triggers node-pressure eviction?", "docs": ["concepts/scheduling-eviction/node-pressure-eviction"]}
+{"id": "a34", "kind": "answerable", "group": "public", "question": "How does the kube-scheduler pick a node for a pod?", "docs": ["concepts/scheduling-eviction/kube-scheduler"]}
+{"id": "a35", "kind": "answerable", "group": "ops", "question": "What is a PodDisruptionBudget?", "docs": ["concepts/workloads/pods/disruptions", "tasks/run-application/configure-pdb"]}
+{"id": "a36", "kind": "answerable", "group": "public", "question": "How does the Horizontal Pod Autoscaler decide how many replicas to run?", "docs": ["concepts/workloads/autoscaling/horizontal-pod-autoscale"]}
+{"id": "a37", "kind": "answerable", "group": "public", "question": "What are the components of the Kubernetes control plane?", "docs": ["concepts/overview/components"]}
+{"id": "a38", "kind": "answerable", "group": "public", "question": "What is the role of etcd in Kubernetes?", "docs": ["concepts/overview/components"]}
+{"id": "a39", "kind": "answerable", "group": "public", "question": "What are namespaces used for?", "docs": ["concepts/overview/working-with-objects/namespaces"]}
+{"id": "a40", "kind": "answerable", "group": "public", "question": "What is the difference between labels and annotations?", "docs": ["concepts/overview/working-with-objects/labels", "concepts/overview/working-with-objects/annotations"]}
+{"id": "a41", "kind": "answerable", "group": "public", "question": "What are finalizers?", "docs": ["concepts/overview/working-with-objects/finalizers"]}
+{"id": "a42", "kind": "answerable", "group": "public", "question": "What does a ResourceQuota limit?", "docs": ["concepts/policy/resource-quotas"]}
+{"id": "a43", "kind": "answerable", "group": "public", "question": "What is a LimitRange?", "docs": ["concepts/policy/limit-range"]}
+{"id": "a44", "kind": "answerable", "group": "public", "question": "What are the three Pod Security Standards levels?", "docs": ["concepts/security/pod-security-standards"]}
+{"id": "a45", "kind": "answerable", "group": "public", "question": "What are good practices for RBAC permissions?", "docs": ["concepts/security/rbac-good-practices"]}
+{"id": "a46", "kind": "answerable", "group": "public", "question": "What is a service account in Kubernetes?", "docs": ["concepts/security/service-accounts"]}
+{"id": "a47", "kind": "answerable", "group": "public", "question": "What is a custom resource?", "docs": ["concepts/extend-kubernetes/api-extension/custom-resources"]}
+{"id": "a48", "kind": "answerable", "group": "public", "question": "What is the operator pattern?", "docs": ["concepts/extend-kubernetes/operator"]}
+{"id": "a49", "kind": "answerable", "group": "public", "question": "What does imagePullPolicy Always do?", "docs": ["concepts/containers/images"]}
+{"id": "a50", "kind": "answerable", "group": "public", "question": "What are container lifecycle hooks like PreStop?", "docs": ["concepts/containers/container-lifecycle-hooks"]}
+{"id": "a51", "kind": "answerable", "group": "ops", "question": "What are static pods?", "docs": ["concepts/workloads/pods/static-pods", "tasks/configure-pod-container/static-pod"]}
+{"id": "a52", "kind": "answerable", "group": "public", "question": "What is garbage collection in Kubernetes?", "docs": ["concepts/architecture/garbage-collection"]}
+{"id": "a53", "kind": "answerable", "group": "ops", "question": "How do I safely drain a node before maintenance?", "docs": ["tasks/administer-cluster/safely-drain-node"]}
+{"id": "a54", "kind": "answerable", "group": "ops", "question": "How do I pull an image from a private registry?", "docs": ["tasks/configure-pod-container/pull-image-private-registry"]}
+{"id": "a55", "kind": "answerable", "group": "ops", "question": "How do I get a shell inside a running container?", "docs": ["tasks/debug/debug-application/get-shell-running-container"]}
+{"id": "a56", "kind": "answerable", "group": "ops", "question": "How do I debug a pod stuck in Pending?", "docs": ["tasks/debug/debug-application/debug-pods"]}
+{"id": "a57", "kind": "answerable", "group": "ops", "question": "How do I enable encryption at rest for Secrets?", "docs": ["tasks/administer-cluster/encrypt-data", "tasks/administer-cluster/kms-provider"]}
+{"id": "a58", "kind": "answerable", "group": "ops", "question": "How do I renew certificates in a kubeadm cluster?", "docs": ["tasks/administer-cluster/kubeadm/kubeadm-certs"]}
+{"id": "a59", "kind": "answerable", "group": "admin", "question": "How do I create a cluster with kubeadm init?", "docs": ["setup/production-environment/tools/kubeadm/create-cluster-kubeadm"]}
+{"id": "a60", "kind": "answerable", "group": "admin", "question": "What is the difference between stacked etcd and external etcd topologies?", "docs": ["setup/production-environment/tools/kubeadm/ha-topology"]}
+{"id": "u01", "kind": "unanswerable", "group": "admin", "question": "What is the capital of France?", "docs": []}
+{"id": "u02", "kind": "unanswerable", "group": "admin", "question": "How do I configure an overlay network in Docker Swarm?", "docs": []}
+{"id": "u03", "kind": "unanswerable", "group": "admin", "question": "What is the monthly price of a GKE Autopilot cluster?", "docs": []}
+{"id": "u04", "kind": "unanswerable", "group": "admin", "question": "How do I write a Terraform module for AWS VPCs?", "docs": []}
+{"id": "u05", "kind": "unanswerable", "group": "admin", "question": "What is the best pizza topping?", "docs": []}
+{"id": "u06", "kind": "unanswerable", "group": "admin", "question": "How do I configure Nomad job priorities?", "docs": []}
+{"id": "u07", "kind": "unanswerable", "group": "admin", "question": "Who won the 2022 football World Cup?", "docs": []}
+{"id": "u08", "kind": "unanswerable", "group": "admin", "question": "How do I set up OpenShift Routes with Red Hat SSO?", "docs": []}
+{"id": "u09", "kind": "unanswerable", "group": "admin", "question": "What is the syntax of a Python list comprehension?", "docs": []}
+{"id": "u10", "kind": "unanswerable", "group": "admin", "question": "How do I tune JVM garbage collection for Elasticsearch?", "docs": []}
+{"id": "u11", "kind": "unanswerable", "group": "admin", "question": "How do I configure Ansible Tower credentials?", "docs": []}
+{"id": "u12", "kind": "unanswerable", "group": "admin", "question": "What is the exchange rate between USD and EUR?", "docs": []}
+{"id": "u13", "kind": "unanswerable", "group": "admin", "question": "How do I reset my Gmail password?", "docs": []}
+{"id": "u14", "kind": "unanswerable", "group": "admin", "question": "How do I configure a Cisco router's BGP neighbors?", "docs": []}
+{"id": "u15", "kind": "unanswerable", "group": "admin", "question": "What are the system requirements for Windows 95?", "docs": []}
+{"id": "u16", "kind": "unanswerable", "group": "admin", "question": "How do I bake sourdough bread?", "docs": []}
+{"id": "u17", "kind": "unanswerable", "group": "admin", "question": "How do I create an Azure DevOps release pipeline?", "docs": []}
+{"id": "u18", "kind": "unanswerable", "group": "admin", "question": "What is the plot of the novel Moby-Dick?", "docs": []}
+{"id": "u19", "kind": "unanswerable", "group": "admin", "question": "How do I configure Jenkins shared libraries?", "docs": []}
+{"id": "u20", "kind": "unanswerable", "group": "admin", "question": "How do I set up a Mesos Marathon framework?", "docs": []}
+{"id": "r01", "kind": "restricted", "group": "public", "question": "How do I safely drain a node before maintenance with kubectl drain?", "docs": []}
+{"id": "r02", "kind": "restricted", "group": "public", "question": "How do I renew kubeadm certificates with kubeadm certs renew?", "docs": []}
+{"id": "r03", "kind": "restricted", "group": "public", "question": "How do I enable encryption at rest with an EncryptionConfiguration file?", "docs": []}
+{"id": "r04", "kind": "restricted", "group": "public", "question": "How do I create a cluster with kubeadm init?", "docs": []}
+{"id": "r05", "kind": "restricted", "group": "public", "question": "How do I install kubeadm, kubelet and kubectl?", "docs": []}
+{"id": "r06", "kind": "restricted", "group": "public", "question": "How do I upgrade a kubeadm cluster to a new minor version?", "docs": []}
+{"id": "r07", "kind": "restricted", "group": "public", "question": "How do I back up an etcd cluster with etcdctl snapshot save?", "docs": []}
+{"id": "r08", "kind": "restricted", "group": "public", "question": "How do I set up a highly available etcd cluster with kubeadm?", "docs": []}
+{"id": "r09", "kind": "restricted", "group": "public", "question": "How do I add Linux worker nodes with kubeadm join?", "docs": []}
+{"id": "r10", "kind": "restricted", "group": "public", "question": "How do I manually rotate CA certificates?", "docs": []}
+{"id": "r11", "kind": "restricted", "group": "public", "question": "How do I configure certificate rotation for the kubelet?", "docs": []}
+{"id": "r12", "kind": "restricted", "group": "public", "question": "How do I use a KMS provider for data encryption?", "docs": []}
+{"id": "r13", "kind": "restricted", "group": "public", "question": "How do I decrypt data that is already encrypted at rest?", "docs": []}
+{"id": "r14", "kind": "restricted", "group": "public", "question": "How do I change the reclaim policy of a PersistentVolume?", "docs": []}
+{"id": "r15", "kind": "restricted", "group": "public", "question": "How do I configure CoreDNS custom nameservers and stub domains?", "docs": []}
+{"id": "r16", "kind": "restricted", "group": "public", "question": "How do I troubleshoot kubeadm init failures?", "docs": []}
+{"id": "r17", "kind": "restricted", "group": "public", "question": "How do I verify signed Kubernetes release artifacts with cosign?", "docs": []}
+{"id": "r18", "kind": "restricted", "group": "public", "question": "How do I enable or disable a feature gate on the kubelet?", "docs": []}
+{"id": "r19", "kind": "restricted", "group": "public", "question": "How do I configure the kubelet with a configuration file?", "docs": []}
+{"id": "r20", "kind": "restricted", "group": "public", "question": "How do I set up the Konnectivity service?", "docs": []}

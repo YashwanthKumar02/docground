@@ -1,0 +1,88 @@
+/* DocGround-specific layout. Shared tokens and components live in chart.css. */
+
+/* question bar */
+.qbar { display: grid; grid-template-columns: minmax(0, 1fr) auto 220px; gap: 6px 20px; align-items: end; padding: 22px 0 14px; border-bottom: 1px solid var(--rule); }
+.qrow { display: flex; gap: 8px; }
+.field.q { flex: 1; min-width: 0; height: 46px; font-size: 16px; border: 1.5px solid var(--ink); padding: 0 14px; }
+.field.q::placeholder { color: #7d8fa0; }
+.qrow .btn { height: 46px; padding: 0 24px; }
+.qopt { display: block; }
+.qopt select { width: 100%; height: 40px; }
+.qopt .seg { height: 40px; }
+.sees { grid-column: 1 / -1; display: flex; align-items: center; gap: 8px; margin: 4px 0 0; }
+
+/* two-pane split */
+.split { display: grid; grid-template-columns: minmax(0, 1fr) 520px; gap: 0; align-items: start; min-height: calc(100vh - 260px); }
+.split > :first-child { padding: 32px 48px 48px 0; border-right: 1px solid var(--rule); min-height: 100%; }
+.split > :last-child { padding: 28px 0 48px 28px; }
+.pane-title { margin: 32px 0 10px; font-size: 13px; font-weight: 600; color: var(--ink-2); }
+
+/* empty state */
+.intro h1 { font-size: 34px; line-height: 1.1; letter-spacing: -0.025em; font-weight: 700; margin: 8px 0 12px; }
+.intro .lede { max-width: 58ch; margin: 0; }
+.examples { display: grid; border: 1px solid var(--rule); border-radius: var(--r); background: var(--sheet); max-width: 720px; }
+.examples li + li { border-top: 1px solid var(--rule); }
+.examples button { width: 100%; text-align: left; display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 14px 16px; background: none; border: 0; cursor: pointer; transition: background-color 0.15s; }
+.examples button:hover { background: var(--d1); }
+.examples li:first-child button { border-radius: var(--r) var(--r) 0 0; }
+.examples li:last-child button { border-radius: 0 0 var(--r) var(--r); }
+.ex-q { font-weight: 500; font-size: 15px; }
+.ex-hint { font-size: 13px; color: var(--ink-2); white-space: nowrap; }
+
+.legend .pane-title { margin-top: 4px; }
+.legend dl { margin: 0 0 18px; display: grid; gap: 0; border: 1px solid var(--rule); border-radius: var(--r); background: var(--sheet); }
+.legend dl > div { display: grid; grid-template-columns: 200px 1fr; gap: 14px; align-items: center; padding: 14px 16px; }
+.legend dl > div + div { border-top: 1px solid var(--rule); }
+.legend dt { display: flex; align-items: center; }
+.legend dd { margin: 0; font-size: 13px; color: var(--ink-2); }
+.fence.mini { display: block; width: 120px; height: 30px; padding: 0; }
+
+/* answer */
+.asked { font-size: 26px; line-height: 1.2; letter-spacing: -0.02em; font-weight: 700; margin: 0 0 18px; max-width: 36ch; }
+.prose { font-size: 17px; line-height: 1.68; max-width: 64ch; }
+.prose p { margin: 0 0 1em; }
+.prose code { font-size: 0.86em; background: var(--d1); border: 1px solid var(--rule); padding: 0 5px; border-radius: 4px; }
+.prose pre { background: var(--ink); color: var(--paper); padding: 14px 16px; border-radius: var(--r); overflow-x: auto; font-size: 13px; line-height: 1.55; }
+.prose pre code { background: none; border: 0; padding: 0; }
+.cite { display: inline-grid; place-items: center; min-width: 20px; height: 20px; margin: 0 2px; padding: 0 5px; vertical-align: 2px; font: 600 11px/1 var(--mono); background: var(--ink); color: var(--paper); border: 0; border-radius: 10px; cursor: pointer; transition: background-color 0.15s; }
+button.cite:hover { background: var(--d4); }
+.note { font-size: 14px; color: var(--ink-2); padding: 10px 14px; border: 1px solid var(--rule); border-radius: var(--r); background: var(--sheet); max-width: 64ch; }
+.receipt { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--rule); max-width: 64ch; }
+
+/* evidence */
+.evidence .fence { margin-bottom: 12px; }
+.cards { display: grid; gap: 10px; }
+.card { background: var(--sheet); border: 1px solid var(--rule); border-radius: var(--r); padding: 14px 16px; scroll-margin: 16px; transition: border-color 0.2s, background-color 0.2s; }
+.card[data-active='true'] { border-color: var(--ink); background: var(--d1); }
+.card-head { display: grid; grid-template-columns: auto 1fr auto; gap: 10px; align-items: start; }
+.num { display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; border: 1.5px solid var(--rule-2); font-size: 11px; font-weight: 500; color: var(--ink-2); }
+.card[data-cited='true'] .num { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.where { font-size: 14px; line-height: 1.35; display: grid; }
+.where strong { font-weight: 600; }
+.sect { color: var(--ink-2); font-size: 13px; }
+.tag { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 500; color: var(--ink-2); text-transform: capitalize; }
+.card .depth, .card > .depth-label { margin: 10px 0 0 32px; }
+.snippet { font-size: 13.5px; line-height: 1.55; color: #26425a; margin: 8px 0 8px 32px; display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; }
+.card[data-active='true'] .snippet { -webkit-line-clamp: unset; }
+.card > a { margin-left: 32px; font-size: 13px; font-weight: 500; }
+
+@media (max-width: 1100px) {
+  .split { grid-template-columns: minmax(0, 1fr) 420px; }
+  .split > :first-child { padding-right: 32px; }
+}
+@media (max-width: 900px) {
+  .qbar { grid-template-columns: 1fr 1fr; }
+  .qform { grid-column: 1 / -1; }
+  .split { grid-template-columns: 1fr; min-height: 0; }
+  .split > :first-child { padding: 24px 0; border-right: 0; border-bottom: 1px solid var(--rule); }
+  .split > :last-child { padding: 24px 0 40px; }
+}
+@media (max-width: 560px) {
+  .qbar { grid-template-columns: 1fr; }
+  .seg { display: flex; }
+  .seg label { flex: 1; justify-content: center; padding: 0 8px; }
+  .intro h1 { font-size: 28px; }
+  .examples button { flex-direction: column; gap: 2px; }
+  .legend dl > div { grid-template-columns: 1fr; gap: 8px; }
+  .card .depth, .card > .depth-label, .snippet, .card > a { margin-left: 0; }
+}

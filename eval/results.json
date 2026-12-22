@@ -1,0 +1,44 @@
+{
+  "run_at": "2026-12-22T12:40:59+00:00",
+  "cases": {
+    "answerable": 60,
+    "unanswerable": 20,
+    "restricted": 20
+  },
+  "retrieval": [
+    {
+      "mode": "vector",
+      "recall_at_5": 0.983,
+      "mrr": 0.901,
+      "leaks": 0,
+      "p50_ms": 12
+    },
+    {
+      "mode": "bm25",
+      "recall_at_5": 0.967,
+      "mrr": 0.838,
+      "leaks": 0,
+      "p50_ms": 12
+    },
+    {
+      "mode": "hybrid",
+      "recall_at_5": 1.0,
+      "mrr": 0.895,
+      "leaks": 0,
+      "p50_ms": 24
+    },
+    {
+      "mode": "hybrid_rerank",
+      "recall_at_5": 0.983,
+      "mrr": 0.858,
+      "leaks": 0,
+      "p50_ms": 1158
+    }
+  ],
+  "abstention": {
+    "threshold": 2.5,
+    "answerable_answered": 1.0,
+    "unanswerable_abstained": 1.0,
+    "restricted_abstained": 0.35
+  }
+}
