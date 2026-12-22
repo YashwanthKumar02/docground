@@ -21,7 +21,7 @@ jobs:
           path: .models
           key: fastembed-${{ hashFiles('docground/retrieve.py') }}
       - run: pip install -r requirements.txt pytest httpx
-      - run: pytest -q tests
+      - run: python -m pytest -q tests
       - name: Build index
         run: python -m docground.retrieve
       - name: Retrieval eval (fails on any permission leak)
